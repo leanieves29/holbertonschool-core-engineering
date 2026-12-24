@@ -34,6 +34,8 @@ different Python files.
 | [`uppercase.py`](./uppercase.py) | Prints a string in uppercase |
 | [`print_last_digit.py`](./print_last_digit.py) | Prints and returns the last digit of a number |
 | [`pow.py`](./pow.py) | Returns a number raised to a specified power |
+| [`simple_add.py`](./simple_add.py) | Defines `add` and prints a sum only when run directly |
+| [`test_import.py`](./test_import.py) | Imports `simple_add` to show that nothing prints |
 
 ## Usage
 
