@@ -26,6 +26,7 @@ using geometric shapes such as rectangles and squares.
 | File | Description |
 |------|-------------|
 | [`README.md`](./README.md) | Overview of this project |
+| [`0-polymorphism_demo.py`](./0-polymorphism_demo.py) | Demonstrates method overriding, polymorphism, `isinstance()` and `issubclass()` |
 | [`base_geometry.py`](./base_geometry.py) | Defines `BaseGeometry` with `area()` and `integer_validator()` |
 | [`1-rectangle.py`](./1-rectangle.py) | Defines `Rectangle`, which inherits from `BaseGeometry` |
 | [`2-rectangle.py`](./2-rectangle.py) | Adds `area()` and `__str__` to `Rectangle` |
