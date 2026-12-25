@@ -53,6 +53,14 @@ python_advanced/
 - Organizing Python projects
 - Writing project documentation
 
+## Usage
+
+Run this from inside `file_handling/`. It creates `notes.txt`, adds a line and prints it:
+
+```bash
+python3 -c "from write_file import write_file; from append_write import append_write; from read_file import read_file; write_file('notes.txt', 'Hello\n'); append_write('notes.txt', 'World\n'); read_file('notes.txt')"
+```
+
 ## Author
 
 **Lea**
