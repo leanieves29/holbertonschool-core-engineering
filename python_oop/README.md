@@ -122,6 +122,18 @@ Together, these concepts strengthened my
 understanding of how to build organized,
 reusable, and maintainable programs.
 
+## Usage
+
+Run these from inside `python_oop/`:
+
+```bash
+python3 inheritance/0-polymorphism_demo.py
+cd abc
+python3 -c "from dragon import Dragon; d = Dragon(); d.swim(); d.fly(); d.roar()"
+```
+
+Each folder's `README.md` describes its files.
+
 ## Author
 
 **Lea**
