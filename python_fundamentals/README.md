@@ -115,6 +115,17 @@ Exception handling helped me recognize the
 importance of anticipating errors and writing
 programs that respond appropriately.
 
+## Usage
+
+Run these from inside `python_fundamentals/`:
+
+```bash
+python3 hello_world/structured_output.py
+python3 control_flow/print_hexa.py
+```
+
+Each folder's `README.md` describes its files.
+
 ## Author
 
 **Lea**
